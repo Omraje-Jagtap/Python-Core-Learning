@@ -49,4 +49,4 @@ The manual-first approach in this repo (writing logic from scratch before reachi
 
 ---
 
-> *"Honest, real-time progress beats a gaming system every single day."*
+> *"Honest, real-time progress beats a gaming system every single day> "*
